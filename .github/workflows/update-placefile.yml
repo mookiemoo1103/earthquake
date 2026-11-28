@@ -2,12 +2,22 @@ name: Update USGS Earthquake Placefile
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "generate_placefile.py"
+      - ".github/workflows/update-placefile.yml"
   schedule:
-    # GitHub Actions scheduled workflows run no more frequently than every 5 minutes.
+    # Refresh every five minutes; GitHub may delay scheduled jobs during high load.
     - cron: "*/5 * * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: usgs-earthquake-placefile
+  cancel-in-progress: false
 
 jobs:
   update-placefile:
@@ -15,6 +25,11 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
       - name: Generate the latest USGS earthquake placefile
         run: python3 generate_placefile.py
@@ -24,5 +39,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add earthquakes_24h.txt
-          git diff --cached --quiet || git commit -m "Update USGS earthquake placefile"
-          git push
+          if git diff --cached --quiet; then
+            echo "Placefile is already current."
+          else
+            git commit -m "Update USGS earthquake placefile"
+            git push
+          fi
