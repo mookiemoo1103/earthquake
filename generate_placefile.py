@@ -47,7 +47,7 @@ def local_datetime(timestamp_ms):
 
 
 def main():
-    # Download the latest USGS earthquake data.
+    # Download the latest USGS past-day feed (USGS refreshes this feed every minute).
     request = urllib.request.Request(
         FEED_URL,
         headers={"User-Agent": USER_AGENT},
@@ -108,6 +108,8 @@ def main():
     # Placefile definitions and existing icon assets.
     lines = [
         "; USGS Earthquakes - Past 24 Hours",
+        f"; Placefile generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}",
+        f"; USGS feed generated: {datetime.fromtimestamp(feed.get('metadata', {}).get('generated', int(datetime.now(timezone.utc).timestamp() * 1000)) / 1000, timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}",
         "; Click an earthquake icon for date, time, magnitude, and depth in miles.",
         "Title: USGS Earthquakes - Last 24 Hours",
         "RefreshSeconds: 10",
