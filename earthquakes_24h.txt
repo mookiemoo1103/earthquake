@@ -1,6 +1,6 @@
 ; USGS Earthquakes - Past 24 Hours
-; Placefile generated: 2026-12-17 00:31:54 UTC
-; USGS feed generated: 2026-12-17 00:31:24 UTC
+; Placefile generated: 2026-12-17 06:32:24 UTC
+; USGS feed generated: 2026-12-17 06:31:53 UTC
 ; Click an earthquake icon for date, time, magnitude, and depth in miles.
 Title: USGS Earthquakes - Last 24 Hours
 RefreshSeconds: 10
@@ -12,6 +12,146 @@ IconFile: 4, 32, 32, 16, 16, "https://raw.githubusercontent.com/mookiemoo1103/ea
 IconFile: 5, 32, 32, 16, 16, "https://raw.githubusercontent.com/mookiemoo1103/earthquake/main/assets/dot_purple.png"
 IconFile: 6, 32, 32, 16, 16, "https://raw.githubusercontent.com/mookiemoo1103/earthquake/main/assets/dot_gray.png"
 Color: 255 255 255
+Object: 61.9450,-148.7010
+  Icon: 0,0,000,2,1,"Date: Dec 17, 2026\nTime: 12:08 AM CST\n2.0 Magnitude\n2.8 Miles Deep"
+  Text: -10,4,1,"2.0"
+End:
+Object: 33.1623,-115.6400
+  Icon: 0,0,000,1,1,"Date: Dec 17, 2026\nTime: 12:02 AM CST\n1.0 Magnitude\n2.4 Miles Deep"
+  Text: -10,4,1,"1.0"
+End:
+Object: 34.2443,-117.4777
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:52 PM CST\n1.1 Magnitude\n6.4 Miles Deep"
+  Text: -10,4,1,"1.1"
+End:
+Object: 33.1630,-115.6430
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:50 PM CST\n1.1 Magnitude\n2.4 Miles Deep"
+  Text: -10,4,1,"1.1"
+End:
+Object: 33.5387,-116.7040
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:45 PM CST\n0.6 Magnitude\n3.9 Miles Deep"
+  Text: -10,4,1,"0.6"
+End:
+Object: 63.3640,-143.7440
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:40 PM CST\n1.5 Magnitude\n6.9 Miles Deep"
+  Text: -10,4,1,"1.5"
+End:
+Object: 37.5410,-118.8017
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:25 PM CST\n1.4 Magnitude\n4.0 Miles Deep"
+  Text: -10,4,1,"1.4"
+End:
+Object: 38.8292,-122.8157
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:04 PM CST\n1.1 Magnitude\n1.3 Miles Deep"
+  Text: -10,4,1,"1.1"
+End:
+Object: 38.8282,-122.8152
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 11:01 PM CST\n1.1 Magnitude\n1.3 Miles Deep"
+  Text: -10,4,1,"1.1"
+End:
+Object: 38.8255,-122.8163
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 10:53 PM CST\n0.8 Magnitude\n1.4 Miles Deep"
+  Text: -10,4,1,"0.8"
+End:
+Object: 38.8200,-122.7963
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 10:51 PM CST\n0.7 Magnitude\n5.5 Miles Deep"
+  Text: -10,4,1,"0.7"
+End:
+Object: 38.8182,-122.8085
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 10:51 PM CST\n1.2 Magnitude\n1.0 Miles Deep"
+  Text: -10,4,1,"1.2"
+End:
+Object: 38.8263,-122.8128
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 10:50 PM CST\n2.7 Magnitude\n1.2 Miles Deep"
+  Text: -10,4,1,"2.7"
+End:
+Object: 33.6792,-116.7945
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 10:47 PM CST\n0.7 Magnitude\n9.2 Miles Deep"
+  Text: -10,4,1,"0.7"
+End:
+Object: 62.4560,-151.2870
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 10:34 PM CST\n2.2 Magnitude\n52.3 Miles Deep"
+  Text: -10,4,1,"2.2"
+End:
+Object: 59.5460,-151.4290
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 10:20 PM CST\n2.5 Magnitude\n26.3 Miles Deep"
+  Text: -10,4,1,"2.5"
+End:
+Object: 37.5413,-118.8058
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 10:19 PM CST\n2.8 Magnitude\n5.3 Miles Deep"
+  Text: -10,4,1,"2.8"
+End:
+Object: 33.6658,-116.7413
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 09:47 PM CST\n0.7 Magnitude\n8.1 Miles Deep"
+  Text: -10,4,1,"0.7"
+End:
+Object: 33.5355,-116.7078
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 09:30 PM CST\n0.8 Magnitude\n4.3 Miles Deep"
+  Text: -10,4,1,"0.8"
+End:
+Object: 33.5313,-116.7118
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 09:19 PM CST\n1.4 Magnitude\n3.9 Miles Deep"
+  Text: -10,4,1,"1.4"
+End:
+Object: 32.9857,-115.7657
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 09:16 PM CST\n1.8 Magnitude\n4.7 Miles Deep"
+  Text: -10,4,1,"1.8"
+End:
+Object: 60.3350,-140.1180
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 09:08 PM CST\n2.3 Magnitude\n3.1 Miles Deep"
+  Text: -10,4,1,"2.3"
+End:
+Object: -28.7328,-67.2459
+  Icon: 0,0,000,3,1,"Date: Dec 16, 2026\nTime: 09:06 PM CST\n4.3 Magnitude\n88.1 Miles Deep"
+  Text: -10,4,1,"4.3"
+End:
+Object: 19.1705,-155.6475
+  Icon: 0,0,000,6,1,"Date: Dec 16, 2026\nTime: 08:49 PM CST\n2.0 Magnitude\n0.8 Miles Deep"
+  Text: -10,4,1,"2.0"
+End:
+Object: 36.5165,-121.0970
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 08:49 PM CST\n1.3 Magnitude\n4.1 Miles Deep"
+  Text: -10,4,1,"1.3"
+End:
+Object: 39.3180,-119.0717
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 08:43 PM CST\n1.6 Magnitude\n3.0 Miles Deep"
+  Text: -10,4,1,"1.6"
+End:
+Object: 38.7875,-122.7657
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 08:26 PM CST\n1.4 Magnitude\n1.7 Miles Deep"
+  Text: -10,4,1,"1.4"
+End:
+Object: 31.9590,-116.2290
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 08:02 PM CST\n1.8 Magnitude\n8.5 Miles Deep"
+  Text: -10,4,1,"1.8"
+End:
+Object: 19.1468,-155.3672
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 07:59 PM CST\n2.3 Magnitude\n17.4 Miles Deep"
+  Text: -10,4,1,"2.3"
+End:
+Object: 38.8307,-122.8200
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 07:53 PM CST\n0.8 Magnitude\n1.0 Miles Deep"
+  Text: -10,4,1,"0.8"
+End:
+Object: 33.6805,-116.7845
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 07:49 PM CST\n0.6 Magnitude\n9.8 Miles Deep"
+  Text: -10,4,1,"0.6"
+End:
+Object: 38.8348,-122.8045
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 07:47 PM CST\n0.5 Magnitude\n2.7 Miles Deep"
+  Text: -10,4,1,"0.5"
+End:
+Object: 35.7440,-117.5930
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 07:37 PM CST\n1.4 Magnitude\n5.3 Miles Deep"
+  Text: -10,4,1,"1.4"
+End:
+Object: 61.9970,-141.1280
+  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 07:18 PM CST\n2.0 Magnitude\n0.9 Miles Deep"
+  Text: -10,4,1,"2.0"
+End:
+Object: 35.0310,-117.6908
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 06:30 PM CST\n1.4 Magnitude\n-0.4 Miles Deep"
+  Text: -10,4,1,"1.4"
+End:
 Object: 60.4880,-152.6930
   Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 06:26 PM CST\n1.0 Magnitude\n6.3 Miles Deep"
   Text: -10,4,1,"1.0"
@@ -88,6 +228,10 @@ Object: 62.3200,-150.8630
   Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 04:13 PM CST\n3.3 Magnitude\n42.3 Miles Deep"
   Text: -10,4,1,"3.3"
 End:
+Object: 51.9013,-177.1962
+  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 03:55 PM CST\n1.1 Magnitude\n2.7 Miles Deep"
+  Text: -10,4,1,"1.1"
+End:
 Object: 61.6520,-148.1010
   Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 03:46 PM CST\n1.5 Magnitude\n16.4 Miles Deep"
   Text: -10,4,1,"1.5"
@@ -96,8 +240,8 @@ Object: 29.1290,-97.8030
   Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 03:44 PM CST\n1.5 Magnitude\n4.9 Miles Deep"
   Text: -10,4,1,"1.5"
 End:
-Object: 52.0213,178.2606
-  Icon: 0,0,000,3,1,"Date: Dec 16, 2026\nTime: 03:41 PM CST\n4.3 Magnitude\n103.0 Miles Deep"
+Object: 51.9427,178.2484
+  Icon: 0,0,000,3,1,"Date: Dec 16, 2026\nTime: 03:41 PM CST\n4.3 Magnitude\n102.8 Miles Deep"
   Text: -10,4,1,"4.3"
 End:
 Object: 33.5032,-116.4558
@@ -128,8 +272,8 @@ Object: 36.9934,-117.8792
   Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 03:15 PM CST\n1.8 Magnitude\n7.7 Miles Deep"
   Text: -10,4,1,"1.8"
 End:
-Object: 52.3021,178.1755
-  Icon: 0,0,000,4,1,"Date: Dec 16, 2026\nTime: 03:13 PM CST\n5.7 Magnitude\n98.5 Miles Deep"
+Object: 52.3539,178.2000
+  Icon: 0,0,000,4,1,"Date: Dec 16, 2026\nTime: 03:13 PM CST\n5.7 Magnitude\n90.7 Miles Deep"
   Text: -10,4,1,"5.7"
 End:
 Object: 60.4500,-150.8490
@@ -668,224 +812,4 @@ Object: 57.9260,-156.1080
   Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 12:33 AM CST\n2.7 Magnitude\n78.4 Miles Deep"
   Text: -10,4,1,"2.7"
 End:
-Object: 53.9145,-166.9880
-  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 12:21 AM CST\n0.5 Magnitude\n10.9 Miles Deep"
-  Text: -10,4,1,"0.5"
-End:
-Object: 17.9585,-66.9287
-  Icon: 0,0,000,2,1,"Date: Dec 16, 2026\nTime: 12:19 AM CST\n2.5 Magnitude\n4.2 Miles Deep"
-  Text: -10,4,1,"2.5"
-End:
-Object: 48.8080,-119.5768
-  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 12:18 AM CST\n1.4 Magnitude\n10.0 Miles Deep"
-  Text: -10,4,1,"1.4"
-End:
-Object: 38.8348,-122.8192
-  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 12:06 AM CST\n0.6 Magnitude\n1.4 Miles Deep"
-  Text: -10,4,1,"0.6"
-End:
-Object: 63.0620,-150.6420
-  Icon: 0,0,000,1,1,"Date: Dec 16, 2026\nTime: 12:03 AM CST\n1.9 Magnitude\n67.1 Miles Deep"
-  Text: -10,4,1,"1.9"
-End:
-Object: 14.9940,-93.8870
-  Icon: 0,0,000,4,1,"Date: Dec 15, 2026\nTime: 11:59 PM CST\n5.4 Magnitude\n29.6 Miles Deep"
-  Text: -10,4,1,"5.4"
-End:
-Object: 38.8322,-122.8113
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:38 PM CST\n0.6 Magnitude\n1.2 Miles Deep"
-  Text: -10,4,1,"0.6"
-End:
-Object: 39.3030,-111.2117
-  Icon: 0,0,000,6,1,"Date: Dec 15, 2026\nTime: 11:30 PM CST\n1.9 Magnitude\n-0.8 Miles Deep"
-  Text: -10,4,1,"1.9"
-End:
-Object: 63.3200,-150.9690
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:29 PM CST\n1.9 Magnitude\n4.4 Miles Deep"
-  Text: -10,4,1,"1.9"
-End:
-Object: 63.1450,-150.9150
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 11:11 PM CST\n2.0 Magnitude\n81.5 Miles Deep"
-  Text: -10,4,1,"2.0"
-End:
-Object: 38.8305,-122.7962
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:08 PM CST\n1.0 Magnitude\n1.4 Miles Deep"
-  Text: -10,4,1,"1.0"
-End:
-Object: 38.7898,-122.7362
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:07 PM CST\n0.9 Magnitude\n1.4 Miles Deep"
-  Text: -10,4,1,"0.9"
-End:
-Object: 61.7070,-149.9170
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:06 PM CST\n1.8 Magnitude\n16.1 Miles Deep"
-  Text: -10,4,1,"1.8"
-End:
-Object: 38.8373,-122.8273
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:03 PM CST\n0.2 Magnitude\n0.8 Miles Deep"
-  Text: -10,4,1,"0.2"
-End:
-Object: 29.1130,-97.8020
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 11:00 PM CST\n1.7 Magnitude\n5.2 Miles Deep"
-  Text: -10,4,1,"1.7"
-End:
-Object: 40.0722,-29.5590
-  Icon: 0,0,000,4,1,"Date: Dec 15, 2026\nTime: 10:53 PM CST\n5.0 Magnitude\n6.2 Miles Deep"
-  Text: -10,4,1,"5.0"
-End:
-Object: 37.1120,-121.4362
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 10:46 PM CST\n1.1 Magnitude\n3.9 Miles Deep"
-  Text: -10,4,1,"1.1"
-End:
-Object: 37.5260,-118.8308
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 10:26 PM CST\n1.4 Magnitude\n2.2 Miles Deep"
-  Text: -10,4,1,"1.4"
-End:
-Object: 35.9532,-117.3878
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 10:19 PM CST\n1.7 Magnitude\n1.8 Miles Deep"
-  Text: -10,4,1,"1.7"
-End:
-Object: 56.4370,-149.1390
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 09:45 PM CST\n3.4 Magnitude\n3.1 Miles Deep"
-  Text: -10,4,1,"3.4"
-End:
-Object: -22.3665,-179.5953
-  Icon: 0,0,000,3,1,"Date: Dec 15, 2026\nTime: 09:43 PM CST\n4.3 Magnitude\n371.4 Miles Deep"
-  Text: -10,4,1,"4.3"
-End:
-Object: 65.2380,-149.4200
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 09:38 PM CST\n1.8 Magnitude\n7.6 Miles Deep"
-  Text: -10,4,1,"1.8"
-End:
-Object: 36.5678,-89.7647
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 09:33 PM CST\n1.8 Magnitude\n3.3 Miles Deep"
-  Text: -10,4,1,"1.8"
-End:
-Object: 28.5450,-98.3990
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 09:31 PM CST\n2.0 Magnitude\n4.3 Miles Deep"
-  Text: -10,4,1,"2.0"
-End:
-Object: 56.4230,-149.2470
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 09:30 PM CST\n3.5 Magnitude\n3.1 Miles Deep"
-  Text: -10,4,1,"3.5"
-End:
-Object: 33.6770,-116.7823
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 09:16 PM CST\n0.7 Magnitude\n9.4 Miles Deep"
-  Text: -10,4,1,"0.7"
-End:
-Object: 61.6850,-151.7500
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 08:54 PM CST\n2.7 Magnitude\n63.1 Miles Deep"
-  Text: -10,4,1,"2.7"
-End:
-Object: 42.0757,-111.7372
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 08:48 PM CST\n1.5 Magnitude\n4.1 Miles Deep"
-  Text: -10,4,1,"1.5"
-End:
-Object: 38.8378,-122.7828
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 08:44 PM CST\n0.5 Magnitude\n1.2 Miles Deep"
-  Text: -10,4,1,"0.5"
-End:
-Object: -8.4169,-80.2337
-  Icon: 0,0,000,3,1,"Date: Dec 15, 2026\nTime: 08:43 PM CST\n4.5 Magnitude\n21.7 Miles Deep"
-  Text: -10,4,1,"4.5"
-End:
-Object: 32.9595,-115.5275
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 08:41 PM CST\n1.5 Magnitude\n5.5 Miles Deep"
-  Text: -10,4,1,"1.5"
-End:
-Object: 19.0865,-67.3178
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 08:40 PM CST\n3.2 Magnitude\n5.4 Miles Deep"
-  Text: -10,4,1,"3.2"
-End:
-Object: -7.7127,128.9909
-  Icon: 0,0,000,3,1,"Date: Dec 15, 2026\nTime: 08:36 PM CST\n4.4 Magnitude\n44.0 Miles Deep"
-  Text: -10,4,1,"4.4"
-End:
-Object: 65.1630,-149.4550
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 08:27 PM CST\n2.1 Magnitude\n4.3 Miles Deep"
-  Text: -10,4,1,"2.1"
-End:
-Object: 55.5680,-156.9910
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 08:24 PM CST\n2.9 Magnitude\n5.5 Miles Deep"
-  Text: -10,4,1,"2.9"
-End:
-Object: -24.3212,179.7991
-  Icon: 0,0,000,3,1,"Date: Dec 15, 2026\nTime: 08:03 PM CST\n4.5 Magnitude\n330.7 Miles Deep"
-  Text: -10,4,1,"4.5"
-End:
-Object: 34.7305,-91.1192
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 07:49 PM CST\n2.1 Magnitude\n6.3 Miles Deep"
-  Text: -10,4,1,"2.1"
-End:
-Object: 35.9882,-120.4630
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:49 PM CST\n0.6 Magnitude\n4.4 Miles Deep"
-  Text: -10,4,1,"0.6"
-End:
-Object: 33.2058,-115.5745
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:22 PM CST\n1.3 Magnitude\n2.0 Miles Deep"
-  Text: -10,4,1,"1.3"
-End:
-Object: 47.5165,-122.8602
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 07:21 PM CST\n2.0 Magnitude\n12.7 Miles Deep"
-  Text: -10,4,1,"2.0"
-End:
-Object: 38.8167,-122.8192
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:19 PM CST\n0.8 Magnitude\n0.8 Miles Deep"
-  Text: -10,4,1,"0.8"
-End:
-Object: 38.8185,-122.7938
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:17 PM CST\n0.8 Magnitude\n1.8 Miles Deep"
-  Text: -10,4,1,"0.8"
-End:
-Object: 58.2870,-154.9540
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:15 PM CST\n0.7 Magnitude\n3.1 Miles Deep"
-  Text: -10,4,1,"0.7"
-End:
-Object: 33.2102,-115.5758
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 07:09 PM CST\n2.2 Magnitude\n2.2 Miles Deep"
-  Text: -10,4,1,"2.2"
-End:
-Object: 61.0320,-152.3330
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 07:06 PM CST\n2.4 Magnitude\n70.7 Miles Deep"
-  Text: -10,4,1,"2.4"
-End:
-Object: 61.0300,-152.3860
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:05 PM CST\n1.6 Magnitude\n70.3 Miles Deep"
-  Text: -10,4,1,"1.6"
-End:
-Object: 61.2160,-147.2230
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 07:01 PM CST\n1.7 Magnitude\n5.2 Miles Deep"
-  Text: -10,4,1,"1.7"
-End:
-Object: 27.4159,138.9200
-  Icon: 0,0,000,4,1,"Date: Dec 15, 2026\nTime: 07:00 PM CST\n5.7 Magnitude\n352.4 Miles Deep"
-  Text: -10,4,1,"5.7"
-End:
-Object: 33.8888,-116.2505
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 06:57 PM CST\n1.4 Magnitude\n1.8 Miles Deep"
-  Text: -10,4,1,"1.4"
-End:
-Object: 33.8863,-116.2495
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 06:55 PM CST\n1.0 Magnitude\n1.7 Miles Deep"
-  Text: -10,4,1,"1.0"
-End:
-Object: 36.6042,-121.2358
-  Icon: 0,0,000,6,1,"Date: Dec 15, 2026\nTime: 06:53 PM CST\n1.9 Magnitude\n4.0 Miles Deep"
-  Text: -10,4,1,"1.9"
-End:
-Object: 60.0050,-153.3620
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 06:50 PM CST\n1.9 Magnitude\n102.9 Miles Deep"
-  Text: -10,4,1,"1.9"
-End:
-Object: 33.9758,-116.7173
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 06:44 PM CST\n0.7 Magnitude\n8.7 Miles Deep"
-  Text: -10,4,1,"0.7"
-End:
-Object: 19.1868,-155.5055
-  Icon: 0,0,000,2,1,"Date: Dec 15, 2026\nTime: 06:42 PM CST\n2.3 Magnitude\n20.8 Miles Deep"
-  Text: -10,4,1,"2.3"
-End:
-Object: 58.1630,-155.3810
-  Icon: 0,0,000,1,1,"Date: Dec 15, 2026\nTime: 06:38 PM CST\n1.0 Magnitude\n3.1 Miles Deep"
-  Text: -10,4,1,"1.0"
-End:
-; Events plotted: 219
+; Events plotted: 200
